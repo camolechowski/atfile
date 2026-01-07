@@ -1,0 +1,22 @@
+{
+  "name": "atfile-extension",
+  "version": "1.0.0",
+  "description": "@file Browser Extension - Reference files in GitHub Issues & PRs with autocomplete",
+  "type": "module",
+  "scripts": {
+    "build": "bun run clean && bun run build:ts && bun run build:assets",
+    "build:ts": "bun build src/background.ts --outfile dist/background.js && bun build src/content.ts --outfile dist/content.js && bun build src/popup.ts --outfile dist/popup.js",
+    "build:assets": "cp src/styles.css dist/styles.css && cp src/popup.html dist/popup.html",
+    "dev": "bun run build && bun run watch",
+    "watch": "bun build src/background.ts --outfile dist/background.js --watch & bun build src/content.ts --outfile dist/content.js --watch & bun build src/popup.ts --outfile dist/popup.js --watch",
+    "clean": "rm -rf dist && mkdir -p dist",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "atfile-core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "typescript": "^5.3.3"
+  }
+}

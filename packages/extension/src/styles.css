@@ -1,0 +1,109 @@
+.at-file-dropdown {
+  position: absolute;
+  z-index: 100000;
+  background: #ffffff;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(140, 149, 159, 0.2);
+  max-height: 300px;
+  overflow-y: auto;
+  min-width: 300px;
+  max-width: 500px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+}
+
+.at-file-dropdown.dark {
+  background: #161b22;
+  border-color: #30363d;
+}
+
+.at-file-dropdown-header {
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #57606a;
+  border-bottom: 1px solid #d0d7de;
+}
+
+.dark .at-file-dropdown-header {
+  color: #8b949e;
+  border-bottom-color: #30363d;
+}
+
+.at-file-dropdown-item {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-bottom: 1px solid #d0d7de;
+}
+
+.at-file-dropdown-item:last-child {
+  border-bottom: none;
+}
+
+.dark .at-file-dropdown-item {
+  border-bottom-color: #30363d;
+}
+
+.at-file-dropdown-item:hover,
+.at-file-dropdown-item.selected {
+  background: #f6f8fa;
+}
+
+.dark .at-file-dropdown-item:hover,
+.dark .at-file-dropdown-item.selected {
+  background: #21262d;
+}
+
+.at-file-dropdown-item-name {
+  font-weight: 500;
+  color: #24292f;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dark .at-file-dropdown-item-name {
+  color: #c9d1d9;
+}
+
+.at-file-dropdown-item-path {
+  font-size: 12px;
+  color: #57606a;
+  margin-top: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dark .at-file-dropdown-item-path {
+  color: #8b949e;
+}
+
+.at-file-dropdown-loading,
+.at-file-dropdown-empty {
+  padding: 16px 12px;
+  text-align: center;
+  color: #57606a;
+}
+
+.dark .at-file-dropdown-loading,
+.dark .at-file-dropdown-empty {
+  color: #8b949e;
+}
+
+.at-file-dropdown-item-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.at-file-match {
+  background-color: #fff8c5;
+}
+
+.dark .at-file-match {
+  background-color: #634d00;
+}

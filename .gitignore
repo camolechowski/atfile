@@ -134,3 +134,9 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# private directories
+packages/website/
+
+# rando
+*.DS_Store

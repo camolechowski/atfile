@@ -1,0 +1,31 @@
+{
+  "name": "atfile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "@file - Reference files in GitHub Issues & PRs with autocomplete",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "bun run build:ext",
+    "dev": "bun run dev:ext",
+
+    "build:ext": "cd packages/extension && bun run build",
+    "dev:ext": "cd packages/extension && bun run dev",
+    "clean:ext": "cd packages/extension && bun run clean",
+
+    "typecheck": "bun run typecheck:all",
+    "typecheck:core": "cd packages/core && bun run typecheck",
+    "typecheck:ext": "cd packages/extension && bun run typecheck",
+    "typecheck:all": "bun run typecheck:core && bun run typecheck:ext",
+
+    "clean": "bun run clean:ext",
+
+    "test": "bun test",
+    "lint": "bunx biome check ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.0",
+    "typescript": "^5.3.3"
+  }
+}
